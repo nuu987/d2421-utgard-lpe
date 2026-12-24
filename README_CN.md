@@ -1,7 +1,10 @@
 # d2421-utgard-lpe
 
 针对 **Anker Nebula Capsule II**（型号 **D2421 / DM8261**）的临时 root 并安装常驻 `su` daemon  
-设备信息：Amlogic S905X，Mali-450 Utgard r8p0，armeabi-v7a（arm32），Linux 4.9.113，Android 9。
+设备信息：Amlogic S905X, Android 9 arm32, Mali-450 Utgard r8p0 vermagic=4.9.y SMP preempt mod_unload modversions ARMv7,
+Linux 4.9.113-gbaf7210-dirty  
+
+> 注意：必须严格匹配此系统版本，否则一般无法使用，建议让AI帮你适配  
 
 从 `adb shell`（uid 2000，`u:r:shell:s0`）出发提权到 `uid=0`，
 并安装一个带标准 `su` 前端的 root 守护进程。

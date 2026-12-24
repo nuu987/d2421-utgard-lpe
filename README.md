@@ -1,8 +1,10 @@
 # d2421-utgard-lpe
 
 Local privilege escalation and persistent `su` for the **Anker Nebula Capsule II**
-(model **D2421 / DM8261**): Amlogic S905X, Mali-450 Utgard r8p0, armeabi-v7a (arm32),
-Linux 4.9.113, Android 9.
+(model **D2421 / DM8261**): Amlogic S905X, Android 9 arm32, Mali-450 Utgard r8p0 vermagic=4.9.y SMP preempt mod_unload modversions ARMv7,
+Linux 4.9.113-gbaf7210-dirty  
+
+> Notice: Must strictly matc the kernel and GPU build version string, otherwise, technically, it won't work. call ai agent to do that work.  
 
 It runs from `adb shell` (uid 2000, `u:r:shell:s0`) to
 `uid=0` and installs a root daemon with a standard `su` front end.
